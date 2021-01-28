@@ -1,6 +1,7 @@
-#### Class 05 - Monday February 8
+#### No class - Monday February 15
 
+#### Class 05 - Wednesday February 17
 ##### Assignment
 1. 
 
-#### Class 04 - Monday February 11
+#### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
