@@ -3,7 +3,7 @@
 * What is the web?
 * Intro to GitHub
 
-##### Assignment for next week:
+##### Assignment for Wednesday:
 1. Sign up for Github. Make sure to verify your account. Once verified - email me yr username. You will receive another email saying "IDMNYU wants to collaborate" - accept it! Once you do this: navigate to [the home page of this wiki](https://github.com/IDMNYU/webDev_A_Spring2021/wiki) and click "EDIT" - add your name and favorite unicode character! ⬆︎⇧abc!@#$%123🌲🌲
 2. Download + install a text editor - VSC, Atom, Sublime
 3. Reading: John Berger -  Ways of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class and to prepare a website response next week. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
@@ -13,3 +13,13 @@
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
 
 #### Class 02 - Monday February 3
+* Intro to Unix + the Command Line 
+  * In Class Exercise: Learning Unix - Clean the Fridge
+* Intro to  HTML - txt + image
+
+##### Assignment for Monday:
+1. Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to  create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before - show us what you know. And most importantly: be creative!
+2. Post the raw HTML + the Web page in the browser anywhere on the web + post a link below:
+
+##### Student Work:
+
