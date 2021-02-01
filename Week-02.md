@@ -1,5 +1,5 @@
 #### Class 03 - Monday February 8
-* Discuss Ways of Seeing Web Pages
+* Discuss _Ways of Seeing_ Web Page Responses
 * Installing Git + Generating an SSH Key
 
 
