@@ -1,5 +1,5 @@
 webDeb Section A - Class participants:
 * Rebecca 🌲
 * Khin 🎶
-* student 3
+* Jules (ᵔᴥᵔ)
 * student 4
