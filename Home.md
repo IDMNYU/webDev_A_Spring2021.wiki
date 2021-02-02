@@ -1,4 +1,5 @@
 webDeb Section A - Class participants:
-* student 1
+* Rebecca 🌲
 * student 2
 * student 3
+student 4
