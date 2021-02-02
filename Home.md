@@ -3,4 +3,5 @@ webDeb Section A - Class participants:
 * Khin 🎶
 * Jules (ᵔᴥᵔ)
 * Jay :grinning:
-* student 5
+* Ziyi 🦁
+* student 6
