@@ -14,7 +14,7 @@
 
 #### Class 02 - Monday February 3
 * Discuss Ways of Seeing 
-* Intro to Unix + the Command Line 
+* Intro to [Unix + the Command Line ](https://github.com/IDMNYU/webDev_A_Spring2021/tree/main/week01#unix-commands)
   * In Class Exercise: Learning Unix - Clean the Fridge
 * Intro to < HTML > - txt + image
 
