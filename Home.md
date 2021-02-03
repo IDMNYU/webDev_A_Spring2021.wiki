@@ -6,3 +6,4 @@ webDeb Section A - Class participants:
 * Ziyi 🦁
 * student 6
 * Alexis 😐
+* Jinho 🐯
