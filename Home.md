@@ -4,7 +4,6 @@ webDeb Section A - Class participants:
 * Jules (ᵔᴥᵔ)
 * Jay :grinning:
 * Ziyi 🦁
-* student 6
 * Alexis 😐
 * Jinho 🐯
 * Dylan ✋
