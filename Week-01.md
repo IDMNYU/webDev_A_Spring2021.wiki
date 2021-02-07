@@ -26,4 +26,4 @@
 ##### Student Work:
 * Rebecca - [my code](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1) and [the impossibility of death in the mind of someone living](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/2)
 
-* Jordan - [My Webpage Response to 'Ways of Seeing'](https://docs.google.com/presentation/d/e/2PACX-1vRCnUisdCPPhqjPM-ADlolcQlJnPhdD7CkgsTfxYbKbe4aR3PD5wblec5vHMIs8_frG1itApm7sox5o/pub?start=false&loop=false&delayms=3000#slide=id.p){:target="_blank" rel="noopener"}
+* Jordan - [My Webpage Response to 'Ways of Seeing'](https://docs.google.com/presentation/d/e/2PACX-1vRCnUisdCPPhqjPM-ADlolcQlJnPhdD7CkgsTfxYbKbe4aR3PD5wblec5vHMIs8_frG1itApm7sox5o/pub?start=false&loop=false&delayms=3000#slide=id.p)
