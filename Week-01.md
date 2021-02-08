@@ -30,4 +30,4 @@
 
 * Jay - [Ways of Seeing History](https://docs.google.com/presentation/d/1E0Eq2OedlUVGdyKcXfXd53vF_rE8Rp_7q5LLtsk5Y3U/edit?usp=sharing)
 
-* Ziyi - [Response to "Ways of Seeing" episode 2](https://drive.google.com/drive/folders/1B_8weV_WNWAyAUVcjlcaOv7Xj6MPvKBO?usp=sharing）
+* Ziyi - [Response to "Ways of Seeing" episode 2](https://drive.google.com/drive/folders/1B_8weV_WNWAyAUVcjlcaOv7Xj6MPvKBO?usp=sharing)
