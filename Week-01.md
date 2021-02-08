@@ -38,4 +38,4 @@
 
 * Jimena - [Ways of Seeing](https://docs.google.com/presentation/d/1zxpZVH6w2rVNg1_98Uje-E5CbDyHt4YcE-9nMbo_SZc/edit?usp=sharing)
 
-*Aaisha- [Reviewing Ways of seeing] (https://drive.google.com/drive/folders/1PtMy0saMEdQ10eB2njWgX1h2G2VZ1jfx?usp=sharing)
+* Aaisha- [Reviewing Ways of seeing] (https://drive.google.com/drive/folders/1PtMy0saMEdQ10eB2njWgX1h2G2VZ1jfx?usp=sharing)
