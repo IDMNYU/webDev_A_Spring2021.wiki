@@ -1,5 +1,5 @@
 #### Class 03 - Monday February 8
-* Discuss _Ways of Seeing_ Web Page Responses
+* Discuss [_Ways of Seeing_ Web Page Responses](https://github.com/IDMNYU/webDev_A_Spring2021/wiki/Week-01#student-work)
 * Installing Git + Generating an SSH Key
 
 ##### Assignment for Thursday:
