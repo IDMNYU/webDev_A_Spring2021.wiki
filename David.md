@@ -1,1 +1,0 @@
--[Response to Ways of Seeing](https://docs.google.com/presentation/d/17U4PSCcoS_lCAhQd-b0eb5ggR5OVUyocJMdT18b5Krc/edit?usp=sharing)
