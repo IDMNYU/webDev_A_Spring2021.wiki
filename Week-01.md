@@ -33,3 +33,5 @@
 * Ziyi - [Response to "Ways of Seeing" episode 2](https://drive.google.com/drive/folders/1B_8weV_WNWAyAUVcjlcaOv7Xj6MPvKBO?usp=sharing)
 
 * Jules - [Ways of Seeing Website Response - The Cycle of Envy](https://docs.google.com/presentation/d/1KUkOSxQoLYvZfk-Vkqna4sJp6_q11Gn3pQKgYNDLAi4/edit?usp=sharing)
+
+* David - [Ways of Seeing Yourself](https://docs.google.com/presentation/d/17U4PSCcoS_lCAhQd-b0eb5ggR5OVUyocJMdT18b5Krc/edit?usp=sharing)
