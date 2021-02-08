@@ -46,3 +46,5 @@
 * Aashna [Ways of Seeing Response](https://docs.google.com/presentation/d/1ZKrfrXYxRS3UJ6QVm40APi9qE6uX-3uJqJ8Pa9rBgfY/edit?usp=sharing)
 
 * Jinho - [The Ways of Seeing] (https://docs.google.com/presentation/d/1Ydw11g_wR3fAfAMNh6A7DmyO1iNxxaJY1NhMyhdU46E/edit#slide=id.p)
+
+* Dylan - [Ways of Seeing] (https://drive.google.com/drive/folders/1ETsTubATXDKPGD3QXTysXW91MvPU43rq?usp=sharing)
