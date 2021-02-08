@@ -48,3 +48,5 @@
 * Jinho - [The Ways of Seeing] (https://docs.google.com/presentation/d/1Ydw11g_wR3fAfAMNh6A7DmyO1iNxxaJY1NhMyhdU46E/edit#slide=id.p)
 
 * Dylan - [Ways of Seeing] (https://drive.google.com/drive/folders/1ETsTubATXDKPGD3QXTysXW91MvPU43rq?usp=sharing)
+
+* Makoto - [Ways of Seeing Response](https://drive.google.com/drive/folders/1mnS8QNzejhy0zULpZdlqeiPh55Otnvhm?usp=sharing)
