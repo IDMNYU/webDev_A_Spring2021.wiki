@@ -24,7 +24,7 @@
 2. Post the raw HTML + the Web page in the browser anywhere on the web + post a link below:
 
 ##### Student Work:
-* Alexis - [Ways of seeing] (https://twitter.com/alexisdenisew/status/1358910009988550657?s=20)
+* Alexis - [ways of seeing](https://twitter.com/alexisdenisew/status/1358910009988550657?s=20)
 
 * Rebecca - [my code](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1) and [the impossibility of death in the mind of someone living](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/2)
 
