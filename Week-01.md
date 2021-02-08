@@ -41,3 +41,5 @@
 * Jimena - [Ways of Seeing](https://docs.google.com/presentation/d/1zxpZVH6w2rVNg1_98Uje-E5CbDyHt4YcE-9nMbo_SZc/edit?usp=sharing)
 
 * Aaisha- [Reviewing Ways of seeing] (https://drive.google.com/drive/folders/1PtMy0saMEdQ10eB2njWgX1h2G2VZ1jfx?usp=sharing)
+
+* Aashna [Ways of Seeing Response](https://docs.google.com/presentation/d/1ZKrfrXYxRS3UJ6QVm40APi9qE6uX-3uJqJ8Pa9rBgfY/edit?usp=sharing)
