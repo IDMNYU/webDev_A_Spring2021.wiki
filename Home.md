@@ -12,3 +12,4 @@ webDeb Section A - Class participants:
 * David 🐥
 * Makoto ☕
 * Jordan 🦖
+* Aashna 🦋
