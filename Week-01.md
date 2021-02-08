@@ -35,3 +35,5 @@
 * Jules - [Ways of Seeing Website Response - The Cycle of Envy](https://docs.google.com/presentation/d/1KUkOSxQoLYvZfk-Vkqna4sJp6_q11Gn3pQKgYNDLAi4/edit?usp=sharing)
 
 * David - [Ways of Seeing Yourself](https://docs.google.com/presentation/d/17U4PSCcoS_lCAhQd-b0eb5ggR5OVUyocJMdT18b5Krc/edit?usp=sharing)
+
+* Jimena - [Ways of Seeing](https://docs.google.com/presentation/d/1zxpZVH6w2rVNg1_98Uje-E5CbDyHt4YcE-9nMbo_SZc/edit?usp=sharing)
