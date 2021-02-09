@@ -8,7 +8,8 @@
 2. [Using Github Pages](https://pages.github.com/) - start setting up a website for you to use this semester.
 3. Push your Ways of Seeing code + link to it from the main page of your site. [Rebecca's example site from last year](https://rebleo.github.io/nyu/s2020/) and [Rebecca's example site for our class](https://rebleo.github.io/nyu/2021/)
 4. Post a link to your class site on the wiki homepage
-
+5. You might have [to configure your username + password]( https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+) so you don't have to input them everytime. I can help with this.
 #### Class 04 - Wednesday February 11
 * < HTML >
 * Setting up class site w/ Github Pages
