@@ -1,7 +1,7 @@
 webDeb Section A - Class participants:
 * Rebecca 🌲
 * Khin 🎶
-* Jules (ᵔᴥᵔ)
+* [Jules](https://jewelsco18.github.io/) (ᵔᴥᵔ)
 * Jay https://jkjaykang.github.io/ :grinning:
 * Ziyi 🦁
 * Alexis 😐
