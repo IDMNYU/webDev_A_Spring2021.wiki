@@ -3,7 +3,7 @@ webDeb Section A - Class participants:
 * Khin 🎶
 * [Jules](https://jewelsco18.github.io/) (ᵔᴥᵔ)
 * [Jay](https://jkjaykang.github.io/) :grinning:
-* Ziyi 🦁
+* [Ziyi](https://ziyiwang716.github.io) 🦁
 * Alexis 😐
 * Jinho 🐯
 * Dylan ✋
