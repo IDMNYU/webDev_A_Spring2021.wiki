@@ -4,7 +4,7 @@ webDeb Section A - Class participants:
 * [Jules](https://jewelsco18.github.io/) (ᵔᴥᵔ)
 * [Jay](https://jkjaykang.github.io/) :grinning:
 * [Ziyi](https://ziyiwang716.github.io) 🦁
-* [Alexis] (http://alexisdenisew.com/webDev) 😐
+* [Alexis](http://alexisdenisew.com/webDev) 😐
 * Jinho 🐯
 * Dylan ✋
 * Gbemi 🌻👩🏿‍💻
