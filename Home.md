@@ -6,7 +6,7 @@ webDeb Section A - Class participants:
 * [Ziyi](https://ziyiwang716.github.io) 🦁
 * [Alexis](http://alexisdenisew.com/webDev) 😐
 * Jinho 🐯
-* Dylan ✋
+* [Dylan](https://dylan-henry618.github.io/Intro-To-Web-Dev/) ✋
 * Gbemi 🌻👩🏿‍💻
 * Aaisha =)
 * [David](https://gdavidgray.github.io/web_dev_page/) 🐥
