@@ -8,7 +8,7 @@ webDeb Section A - Class participants:
 * Jinho 🐯
 * [Dylan](https://dylan-henry618.github.io/Intro-To-Web-Dev/) ✋
 * Gbemi 🌻👩🏿‍💻
-* [Aaisha] (https://ayshafaris99.github.io/2021/)🥰
+* [Aaisha] (https://ayshafaris99.github.io/2021/) 🥰
 * [David](https://gdavidgray.github.io/web_dev_page/) 🐥
 * Makoto ☕
 * Jordan 🦖
