@@ -10,7 +10,7 @@ webDeb Section A - Class participants:
 * Gbemi 🌻👩🏿‍💻
 * [Aaisha](https://ayshafaris99.github.io/2021/) 🥰
 * [David](https://gdavidgray.github.io/web_dev_page/) 🐥
-* Makoto ☕
+* [Makoto](https://mab1324.github.io) ☕
 * Jordan 🦖
 * Aashna 🦋
 * Jimena ♥️
