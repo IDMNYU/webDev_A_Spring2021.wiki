@@ -17,6 +17,7 @@
 * Make sure to include at least two different images - one relative + one absolute. Use at least 6 different semantic HTML tags. Use some basic CSS to change color, make it nice / interesting to look at. Save your work locally.
 * Add your work to your class repo, push to Github + please post a link to your work by your name below before noon on Monday.
 
+#### Reading Response Sites:
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss reagins
