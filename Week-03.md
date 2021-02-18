@@ -4,7 +4,7 @@
 * Review Github Pages
 * The Last Web Dev workflow step! Prototyping using a local HTTP server
 * < HTML >
-* Intro to CSS
+
 
 
 ###### This week's readings:   
@@ -19,3 +19,5 @@
 
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
+* Discuss reagins
+* Intro to CSS
