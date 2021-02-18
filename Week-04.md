@@ -2,10 +2,10 @@
 * More [Net.Art](https://anthology.rhizome.org/)
 * Intro to pair programming presentation net.art project
 
-#### Assignment for Thursday:
+#### Assignment for Wednesday:
 * 
 
-#### Class 08 - Thursday February 25
+#### Class 08 - Wednesday February 24
 
 
-#### Assignment for Tuesday
+#### Assignment for Monday
