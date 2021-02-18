@@ -20,5 +20,6 @@
 #### Reading Response Sites:
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
-* Discuss reagins
+* Discuss readings
+* Using a local HTTP Server to prototype 
 * Intro to CSS
