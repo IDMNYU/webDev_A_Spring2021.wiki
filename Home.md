@@ -12,6 +12,6 @@ webDeb Section A - Class participants:
 * [Makoto](https://mab1324.github.io) ☕
 * Jordan 🦖
 * [Aashna](https://aashnasoni.github.io/index.html) 🦋
-* [Jimena ♥️] (https://jrz260.github.io/webdev2021/) 
+* [Jimena] (https://jrz260.github.io/webdev2021/) ♥️
 * Ibtida 😩
 * [Emilia!!](https://emiliaemcke.github.io)
