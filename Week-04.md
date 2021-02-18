@@ -4,7 +4,7 @@
 * Pair programming studio
 
 ##### Assignment for Wednesday:
-Interactive self portrait sites
+* Interactive self portrait sites
 
 #### Class 08 - Wednesday February 24
 * More [Net.Art](https://anthology.rhizome.org/)
