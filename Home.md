@@ -1,6 +1,5 @@
 webDeb Section A - Class participants:
-* Rebecca 🌲
-* Khin 🎶
+* [Rebecca](https://rebleo.github.io)
 * [Jules](https://jewelsco18.github.io/) (ᵔᴥᵔ)
 * [Jay](https://jkjaykang.github.io/) :grinning:
 * [Ziyi](https://ziyiwang716.github.io) 🦁
