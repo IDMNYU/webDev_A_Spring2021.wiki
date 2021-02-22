@@ -7,11 +7,16 @@
 
 ##### Assignment for Wednesday:
 * Create an interactive portrait of your partner. If you do not have a partner, create a self portrait. Publish your work and post a link to your portrait and wireframe here. Come to class prepared to introduce your partner(s) and your collaboration.
-* Read: [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
-https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html - 2019
+
+* 
 
 #### Class 08 - Wednesday February 24
+* responsive web 
+  * flex + grid display
 * [net.art](https://anthology.rhizome.org/)
 * Intro to pair programming presentation net.art project
 
 ##### Assignment for Monday
+* code exercise: flexbox froggy + grid garden
+* Read: [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
+* https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html - 2019
