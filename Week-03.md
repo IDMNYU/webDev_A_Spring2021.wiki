@@ -22,6 +22,7 @@
 
 #### Reading Response Sites:
 [Jay](https://jkjaykang.github.io/Week3/WebResponse.html)
+[Makoto](https://mab1324.github.io/hw2/)
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss readings
