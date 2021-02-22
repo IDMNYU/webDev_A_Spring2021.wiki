@@ -4,7 +4,7 @@
 * Discuss reading response sites
 * Site maps + wireframes
 * pair programming portrait studio
-  ** in breakout rooms, tell your partner about yourself. Interests, likes, what you look like, etc. Together discuss how you want to approach the portraits, do you want to try to create cartoon inspired likenesses in HTML + CSS? Or have a grid of images of yr partner’s fave foods, movies, etc. Using zoom’s white board function - create a wireframe to sketch out your idea for the portrait. Collaborate!! Make sure to ** save your whiteboard wireframes **to post along with your finished site.
+  ** in breakout rooms, tell your partner about yourself. Interests, likes, what you look like (cameras may help ;) etc. Together discuss how you want to approach the portraits, do you want to try to create cartoon inspired likenesses in HTML + CSS? Or have a grid of images of yr partner’s fave foods, movies, etc. Using zoom’s white board function - create a wireframe to sketch out your idea for the portrait. Collaborate!! Make sure to ** save your whiteboard wireframes **to post along with your finished site.
 
 ##### Assignment for Wednesday:
 * Create an interactive portrait of your partner. If you do not have a partner, create a self portrait.
