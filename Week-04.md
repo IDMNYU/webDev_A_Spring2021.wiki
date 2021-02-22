@@ -1,4 +1,4 @@
-** For anyone looking at this after 8:30pm Sunday - Rebecca is in the process of making notes. If anything isn't clear - please hold off and check back later on Monday! Thx**
+**For anyone looking at this after 8:30pm Sunday - Rebecca is in the process of making notes. If anything isn't clear - please hold off and check back later on Monday! Thx**
 
 #### Class 07 - Monday February 22
 * Discuss reading response sites
