@@ -25,6 +25,7 @@
 * [Makoto](https://mab1324.github.io/hw2/)
 * [David](https://gdavidgray.github.io/web_dev_page/week3/)
 * [Jules](https://jewelsco18.github.io/Homework_2/hw2_index.html)
+*[Alexis](http://alexisdenisew.com/webDev/LLW/index.html)
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss readings
