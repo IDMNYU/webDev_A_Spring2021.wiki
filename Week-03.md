@@ -21,8 +21,8 @@
 * Add your work to your class repo, push to Github + post a link to your work by your name below before noon on Monday.  
 
 #### Reading Response Sites:
-[Jay](https://jkjaykang.github.io/Week3/WebResponse.html)
-[Makoto](https://mab1324.github.io/hw2/)
+* [Jay](https://jkjaykang.github.io/Week3/WebResponse.html)
+* [Makoto](https://mab1324.github.io/hw2/)
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss readings
