@@ -6,7 +6,7 @@
   ** in breakout rooms, tell your partner about yourself. Interests, likes, what you look like (cameras may help ;) etc. Together discuss how you want to approach the portraits, do you want to try to create cartoon inspired likenesses in HTML + CSS? Or have a grid of images of yr partner’s fave foods, movies, etc. Using zoom’s white board function - create a wireframe to sketch out your idea for the portrait. Collaborate!! Make sure to ** save your whiteboard wireframes **to post along with your finished site.
 
 ##### Assignment for Wednesday:
-* Create an interactive portrait of your partner. If you do not have a partner, create a self portrait.
+* Create an interactive portrait of your partner. If you do not have a partner, create a self portrait. Publish your work and post a link to your portrait and wireframe here. Come to class prepared to introduce your partner(s) and your collaboration.
 * Read: [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
 https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html - 2019
 
