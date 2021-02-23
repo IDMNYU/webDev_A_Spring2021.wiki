@@ -7,7 +7,7 @@
 #### Pair programming portrait assignment: 
 This is an exercise in rapid prototyping and thinking outside the [box model](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model). In breakout rooms, tell your partner about yourself. Interests, likes, what you look like (cameras on may help ;) etc. Together discuss how you want to approach the portraits, do you want to try to create cartoon inspired likenesses in HTML + CSS? Or have a grid of images of yr partner’s fave foods, movies, etc. Using zoom’s white board function - create a wireframe to sketch out your idea for the portrait. Collaborate!! Make sure to **save your whiteboard wireframes** to post along with your finished site.
 
-Projects must include:
+* Projects must include:
 0. Wireframe (saved as a png via Zoom) + hosted on your site
 1. External css styling
 2. Semantic html tags
