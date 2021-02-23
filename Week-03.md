@@ -27,6 +27,7 @@
 * [Jules](https://jewelsco18.github.io/Homework_2/hw2_index.html)
 * [Alexis](http://alexisdenisew.com/webDev/LLW/index.html)
 * [Jimena](https://jrz260.github.io/webdev2021/week3/week3.html)
+* [Dylan](https://dylan-henry618.github.io/Intro-To-Web-Dev/Week2/HW2.html)
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss readings
