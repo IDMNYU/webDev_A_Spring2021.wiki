@@ -19,7 +19,8 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 
 #### Class 08 - Wednesday February 24
 * Pair programming - portrait studio 
-
+##### Pair portraits
+* Rebecca - [my wireframe!](https://raw.githubusercontent.com/IDMNYU/webDev_D_Spring2021/main/week04/code/Whiteboard%5B1%5D-01.png) and [my site](https://raw.githubusercontent.com/IDMNYU/webDev_D_Spring2021/main/week04/code/crazy.png)
 ##### Assignment for Monday
 * code exercise: flexbox froggy + grid garden
 * Read: [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
