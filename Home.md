@@ -14,3 +14,4 @@ webDeb Section A - Class participants:
 * [Jimena](https://jrz260.github.io/webdev2021/) ♥️
 * Ibtida 😩
 * [Emilia!!](https://emiliaemcke.github.io)
+* [Maxine](https://ma4496.github.io)🐢 
