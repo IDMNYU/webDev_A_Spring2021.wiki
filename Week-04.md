@@ -15,13 +15,10 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 4. At least TEN css properties not covered in class or sample code. 
 5. Wireframe + site published on Github pages and linked by your names below.
 
-##### Pair programming portraits:
+
 
 #### Class 08 - Wednesday February 24
-* responsive web 
-  * flex + grid display
-* [net.art](https://anthology.rhizome.org/)
-* Intro to pair programming presentation net.art project
+* Pair programming - portrait studio 
 
 ##### Assignment for Monday
 * code exercise: flexbox froggy + grid garden
