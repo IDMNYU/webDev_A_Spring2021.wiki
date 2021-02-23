@@ -1,1 +1,0 @@
-https://ma4496.github.io
