@@ -22,13 +22,14 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 ##### Pair portraits
 * Rebecca - [my wireframe!](https://raw.githubusercontent.com/IDMNYU/webDev_D_Spring2021/main/week04/code/Whiteboard%5B1%5D-01.png) and [my site](https://raw.githubusercontent.com/IDMNYU/webDev_D_Spring2021/main/week04/code/crazy.png)
 * Ibtida + Dylan
-* Aashna + David
+* Aashna, Jimena + Jinho
 * Entasa + Maxine
 * Aaisha + Jay
 * Jules + Makoto
 * Jordan - [my wireframe](https://docs.google.com/presentation/d/e/2PACX-1vQxbjmOsYmxom9okYJGkXp2mQ61iTdy_luKxRM0Q11L_JjwZIUEgVPWVrajrf6FI9IbijBh_4JjZiiA/pub?start=false&loop=false&delayms=3000) and [my site](https://jordanchan01.github.io/Week4Portrait/index.html)
 * Ziyi - [my wireframe](https://github.com/ZiyiWang716/ZiyiWang716.github.io/blob/master/week4/wireframe.png) and [my site](https://ziyiwang716.github.io/week4/index.html)
 * Jimena - [my wireframe](https://jrz260.github.io/webdev2021/week4/wireframe.html) and [my site](https://jrz260.github.io/webdev2021/week4/week4.html)
+* David
 
 ##### Assignment for Monday
 * Code exercise: [Flexbox froggy](https://flexboxfroggy.com/) + [Grid Garden](https://cssgridgarden.com/)
