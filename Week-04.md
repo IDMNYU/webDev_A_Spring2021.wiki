@@ -26,6 +26,8 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Entasa + Maxine
 * Aaisha + Jay
 * Jules + Makoto
+* Jordan - [my wireframe](https://docs.google.com/presentation/d/e/2PACX-1vQxbjmOsYmxom9okYJGkXp2mQ61iTdy_luKxRM0Q11L_JjwZIUEgVPWVrajrf6FI9IbijBh_4JjZiiA/pub?start=false&loop=false&delayms=3000) and [my site](https://jordanchan01.github.io/Week4Portrait/index.html)
+
 ##### Assignment for Monday
 * code exercise: flexbox froggy + grid garden
 * Read: [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
