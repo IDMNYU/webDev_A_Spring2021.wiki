@@ -31,6 +31,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 
 ##### Assignment for Monday
 * code exercise: flexbox froggy + grid garden
-* Read: [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
-* https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html - 2019
-* https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html - May 2020
+* Read: 
+  * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
+  * [The Art of the Internet, Restored and Out in the World](https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html) - 2019
+* [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
