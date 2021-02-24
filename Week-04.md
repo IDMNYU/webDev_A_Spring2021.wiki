@@ -37,4 +37,4 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
   * [The Art of the Internet, Restored and Out in the World](https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html) - 2019
   * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
-* Spend time looking at projects on [Rhizome's net.art Anthology](https://anthology.rhizome.org/) and [the Chronus Art Center online exhibitions](http://www.chronusartcenter.org/en/exhibition/)- note projects you are interested in presenting for the class
+* Spend time looking at projects on [Rhizome's net.art Anthology](https://anthology.rhizome.org/) and/or [Chronus Art Center's last three exhibitions - not **before March 30, 2020**](http://www.chronusartcenter.org/en/exhibition/)- note projects you are interested in presenting for the class
