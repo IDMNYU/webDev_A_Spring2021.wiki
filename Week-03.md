@@ -31,6 +31,7 @@
 * [Ziyi](https://ziyiwang716.github.io/week3/index.html)
 * [Maxine](https://ma4496.github.io/week3/index.html)
 * [Jordan](https://jordanchan01.github.io/Week3/index.html)
+* [Jinho](https://jinho72.github.io/)
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss readings
