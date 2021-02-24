@@ -30,8 +30,8 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Ziyi - [my wireframe](https://github.com/ZiyiWang716/ZiyiWang716.github.io/blob/master/week4/wireframe.png) and [my site](https://ziyiwang716.github.io/week4/index.html)
 
 ##### Assignment for Monday
-* code exercise: flexbox froggy + grid garden
+* Code exercise: [Flexbox froggy](https://flexboxfroggy.com/) + [Grid Garden](https://cssgridgarden.com/)
 * Read: 
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
   * [The Art of the Internet, Restored and Out in the World](https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html) - 2019
-* [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
+  * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
