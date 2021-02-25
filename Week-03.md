@@ -32,6 +32,7 @@
 * [Maxine](https://ma4496.github.io/week3/index.html)
 * [Jordan](https://jordanchan01.github.io/Week3/index.html)
 * [Jinho](https://jinho72.github.io/)
+* [Aaisha](https://ayshafaris99.github.io/2021/week03/week03.html)
 
 #### Class 06 -Thursday February 18 (NYU runs on a Monday schedule)
 * Discuss readings
