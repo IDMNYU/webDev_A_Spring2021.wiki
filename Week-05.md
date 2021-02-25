@@ -1,4 +1,5 @@
 #### Class 09 - Monday March 1
+* Discuss CSS Portraits
 * responsive web 
   * flex + grid display
 * [net.art](https://anthology.rhizome.org/)
