@@ -32,6 +32,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * David
 
 ##### Assignment for Monday
+* If you haven't already - finish your classmate portrait site and post by your names below.
 * Code exercise: [Flexbox froggy](https://flexboxfroggy.com/) + [Grid Garden](https://cssgridgarden.com/)
 * Read: 
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
