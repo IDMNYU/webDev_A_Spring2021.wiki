@@ -40,4 +40,6 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
   * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
 * Spend time looking at projects on [Rhizome's net.art Anthology](https://anthology.rhizome.org/) and/or [Chronus Art Center's last three exhibitions - all which were mounted during the pandemic](http://www.chronusartcenter.org/en/exhibition/)- note projects you are interested in presenting for the class
 
+
+##### Portraits
 * Jimena's portrait of [Jinho](https://jrz260.github.io/webdev2021/feb24/portrait.html)
