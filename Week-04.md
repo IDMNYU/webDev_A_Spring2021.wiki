@@ -24,7 +24,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Ibtida + Dylan
 * Aashna, Jimena + Jinho
 * Entasa + Maxine
-* Aaisha + Jay
+* Aaisha + Jay - [wireframe](https://github.com/jkjaykang/jkjaykang.github.io/blob/master/Week4/whiteboard.PNG), [Jay's portrait of Aaisha](https://jkjaykang.github.io/Week4/PartnerPortrait.html)
 * Jules + Makoto
 * Jordan - [my wireframe](https://docs.google.com/presentation/d/e/2PACX-1vQxbjmOsYmxom9okYJGkXp2mQ61iTdy_luKxRM0Q11L_JjwZIUEgVPWVrajrf6FI9IbijBh_4JjZiiA/pub?start=false&loop=false&delayms=3000) and [my site](https://jordanchan01.github.io/Week4Portrait/index.html)
 * Ziyi - [my wireframe](https://github.com/ZiyiWang716/ZiyiWang716.github.io/blob/master/week4/wireframe.png) and [my site](https://ziyiwang716.github.io/week4/index.html)
