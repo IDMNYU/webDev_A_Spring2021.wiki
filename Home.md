@@ -15,3 +15,4 @@ webDeb Section A - Class participants:
 * [Ibtida](https://ibtidaifreet.github.io/ibtida_ifreet.github.io/) 😩
 * [Emilia!!](https://emiliaemcke.github.io)
 * [Maxine](https://ma4496.github.io)🐢 
+* [Entasa](https://Entasa.github.io) 
