@@ -48,3 +48,4 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Aashna's portrait of [Jimena](https://aashnasoni.github.io/Jimenasportraitweek4.html)
 * [David's self portrait](https://gdavidgray.github.io/web_dev_page/week4/)
 * Jinho's portrait of [Aashna](https://jinho72.github.io/week04/Aashna.html)
+* Entasa's portrait of [Maxine] (https://entasa.github.io/Week4/practice.html)
