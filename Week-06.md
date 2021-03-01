@@ -1,5 +1,6 @@
 #### Class 11 - Monday March 8
 * Pair programming presentations
+* CSS Animations
 
 
 #### Assignment for Wednesday:
