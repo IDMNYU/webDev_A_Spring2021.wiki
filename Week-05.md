@@ -12,4 +12,6 @@
 * Pair programming studio 
 
 #### Assignment for Monday
-* Finish you presentation web site. Come to class prepared to do your presentation. If you are an asynch student, please record your presentation and post to discord. 
+* Finish you presentation web site. Come to class prepared to do your presentation. If you are an asynch student, please record your presentation and post to discord. Post a link to your finished sites below.
+
+#### net.art pair programming presentation sites:
