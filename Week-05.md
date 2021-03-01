@@ -3,7 +3,7 @@
 * responsive web 
   * flex + grid display
 * [net.art](https://anthology.rhizome.org/)
-* Intro to:  💾   Pair programming presentation net.art project
+* [Intro to:  💾   Pair programming presentation net.art project](https://github.com/IDMNYU/webDev_A_Spring2021/blob/main/week05/net_art.md)
 
 #### Assignment for Wednesday:
 * Meet with your partner over Zoom. Look at the work together and talk about the experience of looking at it. Make notes - this conversation will lead to your talking points in the presentation. Take screen shots and/or recordings of yourself interacting with the work. If you each have a different experience of the piece - great! Show us and talk about the differences. Not simply "i liked it, s/he didn't" but actually what you each materially experienced on your different screens. 
