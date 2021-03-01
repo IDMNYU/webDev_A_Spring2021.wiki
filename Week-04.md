@@ -46,4 +46,4 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Jules's portrait of [Makoto](https://jewelsco18.github.io/Homework_3/hw3_index.html)
 * Aashna's portrait of [Jimena](https://aashnasoni.github.io/Jimenasportraitweek4.html)
 * [David's self portrait](https://gdavidgray.github.io/web_dev_page/week4/)
-* Jinho's portrait of [Aashna](https://jinho72.github.io/week04)
+* Jinho's portrait of [Aashna](https://jinho72.github.io)
