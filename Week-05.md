@@ -2,6 +2,7 @@
 * Discuss CSS Portraits
 * responsive web 
   * flex + grid display
+  * [this week's lecture](https://github.com/IDMNYU/webDev_A_Spring2021/blob/main/week05/week05.pdf)
 * [net.art](https://anthology.rhizome.org/)
 * [Intro to:  💾   Pair programming presentation net.art project](https://github.com/IDMNYU/webDev_A_Spring2021/blob/main/week05/net_art.md)
 
