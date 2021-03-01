@@ -44,3 +44,4 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 ##### Portraits
 * Jimena's portrait of [Jinho](https://jrz260.github.io/webdev2021/feb24/portrait.html)
 * Jules's portrait of [Makoto](https://jewelsco18.github.io/Homework_3/hw3_index.html)
+* Aashna's portrait of [Jimena](https://aashnasoni.github.io/Jimenasportraitweek4.html)
