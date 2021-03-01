@@ -30,6 +30,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Ziyi - [my wireframe](https://github.com/ZiyiWang716/ZiyiWang716.github.io/blob/master/week4/wireframe.png) and [my site](https://ziyiwang716.github.io/week4/index.html)
 * Jimena - [my wireframe](https://jrz260.github.io/webdev2021/week4/wireframe.html) and [my site](https://jrz260.github.io/webdev2021/week4/week4.html)
 * David
+* Jinho - [my wireframe](https://docs.google.com/presentation/d/1DyNxkTcV1i8eCvKYC0zHTa5_a3bQaeMK-Z40_i4NAiE/edit#slide=id.gc1784152f0_0_3)
 
 ##### Assignment for Monday
 * If you haven't already - finish your classmate portrait site and post by your names below.
