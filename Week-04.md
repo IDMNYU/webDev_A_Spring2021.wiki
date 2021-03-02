@@ -51,3 +51,4 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Jinho's portrait of [Aashna](https://jinho72.github.io/week04/Aashna.html)
 * Entasa's portrait of [Maxine](https://entasa.github.io/Week4/practice.html)
 * Maxine's portrait of [Entasa](https://ma4496.github.io/week4/)
+* Emilia portrait of Emilia (https://emiliaemcke.github.io/week04.html)
