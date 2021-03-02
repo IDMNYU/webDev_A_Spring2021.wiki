@@ -25,7 +25,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Aashna, Jimena + Jinho
 * Entasa + Maxine
 * Aaisha + Jay - [wireframe](https://github.com/jkjaykang/jkjaykang.github.io/blob/master/Week4/whiteboard.PNG), [Jay's portrait of Aaisha](https://jkjaykang.github.io/Week4/PartnerPortrait.html)
-* Jules + Makoto
+* Jules + Makoto - [wireframes](https://docs.google.com/drawings/d/1r5s7WgfBCW05LMOkj9HY2PDJUQMSo4FLoOiAW-LcGNE/edit?usp=sharing)
 * Jordan - [my wireframe](https://docs.google.com/presentation/d/e/2PACX-1vQxbjmOsYmxom9okYJGkXp2mQ61iTdy_luKxRM0Q11L_JjwZIUEgVPWVrajrf6FI9IbijBh_4JjZiiA/pub?start=false&loop=false&delayms=3000) and [my site](https://jordanchan01.github.io/Week4Portrait/index.html)
 * Ziyi - [my wireframe](https://github.com/ZiyiWang716/ZiyiWang716.github.io/blob/master/week4/wireframe.png) and [my site](https://ziyiwang716.github.io/week4/index.html)
 * Jimena - [my wireframe](https://jrz260.github.io/webdev2021/week4/wireframe.html) and [my site](https://jrz260.github.io/webdev2021/week4/week4.html)
@@ -45,6 +45,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 ##### Portraits
 * Jimena's portrait of [Jinho](https://jrz260.github.io/webdev2021/feb24/portrait.html)
 * Jules's portrait of [Makoto](https://jewelsco18.github.io/Homework_3/hw3_index.html)
+* Makoto's portrait of [Jules](https://mab1324.github.io/hw3/)
 * Aashna's portrait of [Jimena](https://aashnasoni.github.io/Jimenasportraitweek4.html)
 * [David's self portrait](https://gdavidgray.github.io/web_dev_page/week4/)
 * Jinho's portrait of [Aashna](https://jinho72.github.io/week04/Aashna.html)
