@@ -1,5 +1,5 @@
 #### Class 13 - Monday March 15
-* Discuss midterm project ideas
+* Midterm code studio 
 
 #### Assignment for Wednesday:
 * Come to class with a prototype of your midterm project to user test during class. 
