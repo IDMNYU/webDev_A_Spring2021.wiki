@@ -20,13 +20,13 @@
 
 #### net.art pair programming presentation sites:
 * Ziyi + Jordan
-* Maxine + Jimena - 
-* Ashna + Jules
-* Jay + David
-* Aaisha + Makoto
-* Entasa, Dylan + Jinho
-* Emilia
-* Ibtida
-* Lucy
-* Amanuel
-* Alexis
+* Maxine + Jimena - Image Objects
+* Ashna + Jules - Into Time
+* Jay + David - Starry Night
+* Aaisha + Makoto -- The Game
+* Entasa, Dylan + Jinho - ??
+* Emilia -??
+* Ibtida - ???
+* Lucy -  ??
+* Amanuel - ??
+* Alexis - ??
