@@ -1,5 +1,5 @@
 #### Class 13 - Monday March 15
-* Midterm code studio  (class optional)
+* Midterm code studio -- no class
 
 #### Assignment for Wednesday:
 * Come to class with a prototype of your midterm project to user test during class. 
