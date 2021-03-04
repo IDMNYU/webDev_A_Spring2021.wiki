@@ -23,9 +23,9 @@
   * Maxine + Jimena's link can go here!
 * Ashna + Jules - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL
   * A + J's link can go here
-* Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG  
+* Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG, 1999
   * J + D's link can go here (so the syntax is space space asterik to indent this line)
-1999
+
 * Aaisha + Makoto -- [The Game](https://anthology.rhizome.org/the-game-the-game) - ANGELA WASHKO, 2016 - 2019
   * etc
 * Entasa, Dylan + Jinho - ??
