@@ -30,7 +30,7 @@
   * etc
 * Entasa, Dylan + Jinho - ??
 * Ziyi + Jordan - ??
-Folks below should be in touch with me if they partner up with someone and what artwork they will present on Monday.
+##### Folks below should be in touch with me if they partner up with someone and what artwork they will present on Monday.
 * Emilia -??
 * Ibtida - ???
 * Lucy -  ??
