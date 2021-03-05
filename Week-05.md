@@ -28,7 +28,7 @@
 
 * Aaisha + Makoto -- [The Game](https://anthology.rhizome.org/the-game-the-game) - ANGELA WASHKO, 2016 - 2019
   * etc
-* Entasa, Dylan + Jinho - [LUNGS](https://anthology.rhizome.org/lungs)
+* Entasa, Dylan + Jinho - [LUNGS](https://anthology.rhizome.org/lungs) - Graham Harwood & Matsuko Yokokiji
 * Ziyi + Jordan - [We=Link: Ten Easy Pieces](http://we-link.chronusartcenter.org/) - LI WEIYI, 2020
 ##### Folks below should be in touch with me if they partner up with someone and what artwork they will present on Monday.
 * Emilia -??
