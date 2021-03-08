@@ -8,4 +8,4 @@
 * Midterm Project Uster Testing
 
 #### Midterm Projects Due by Friday March 19th at 11:59pm
-* 
+##### Midterm Projcts:
