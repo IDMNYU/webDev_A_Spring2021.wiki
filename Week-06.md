@@ -1,5 +1,6 @@
 #### Class 11 - Monday March 8
-* Pair programming presentations
+* Pair programming net.art presentations
+* [Intro to Midterm](https://github.com/IDMNYU/webDev_A_Spring2021/blob/main/week06/mdtrm.md)
 * CSS Animations
 
 
