@@ -22,7 +22,7 @@
 * Maxine + Jimena - [Image Objects](https://anthology.rhizome.org/image-objects) - Artie Vierkant
   * Maxine + Jimena's link can go here!
 * Ashna + Jules - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL
-  * A + J's link can go here
+  * [Into Time Presentation](https://jewelsco18.github.io/Homework_4/slide1_index.html)
 * Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG, 1999
   * J + D's link can go here (so the syntax is space space asterik to indent this line)
 
