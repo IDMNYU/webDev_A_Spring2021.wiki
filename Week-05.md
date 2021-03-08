@@ -25,6 +25,9 @@
   * [Into Time Presentation](https://jewelsco18.github.io/Homework_4/slide1_index.html)
 * Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG, 1999
   * J + D's link can go here (so the syntax is space space asterik to indent this line)
+* Alexis - [Nasty Nets](https://anthology.rhizome.org/nasty-nets)- JOHN MICHAEL BOLING, JOEL HOLMBERG, GUTHRIE LONERGAN, MARISA OLSON, ET AL
+  * [Nasty Nets Presentation](https://personalprof.alexiswilliams1.repl.co/webDev/netArt/index.html)
+
 
 * Aaisha + Makoto -- [The Game](https://anthology.rhizome.org/the-game-the-game) - ANGELA WASHKO, 2016 - 2019
   * etc
