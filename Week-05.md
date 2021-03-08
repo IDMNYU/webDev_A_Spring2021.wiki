@@ -20,7 +20,7 @@
 
 #### net.art pair programming presentation sites:
 * Maxine + Jimena - [Image Objects](https://anthology.rhizome.org/image-objects) - Artie Vierkant
-  * Maxine + Jimena's link can go here!
+  * [Image Objects Presentation] (https://ma4496.github.io/week5/index.html)
 * Ashna + Jules - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL
   * [Into Time Presentation](https://jewelsco18.github.io/Homework_4/slide1_index.html)
 * Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG, 1999
