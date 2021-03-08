@@ -24,7 +24,7 @@
 * Ashna + Jules - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL
   * [Into Time Presentation](https://jewelsco18.github.io/Homework_4/slide1_index.html)
 * Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG, 1999
-  * https://jkjaykang.github.io/Week5/pages/homepage.html
+  * [Starry Night Presentation]https://jkjaykang.github.io/Week5/pages/homepage.html
 * Alexis - [Nasty Nets](https://anthology.rhizome.org/nasty-nets) - JOHN MICHAEL BOLING, JOEL HOLMBERG, GUTHRIE LONERGAN, MARISA OLSON, ET AL
   * [Nasty Nets Presentation](https://personalprof.alexiswilliams1.repl.co/webDev/netArt/index.html)
 
