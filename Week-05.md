@@ -34,6 +34,7 @@
 * Entasa, Dylan + Jinho - [LUNGS](https://anthology.rhizome.org/lungs) - Graham Harwood & Matsuko Yokokiji
   * [Lungs Presentation](https://dylan-henry618.github.io/Lungs-Presentation/index.html)
 * Ziyi + Jordan - [We=Link: Ten Easy Pieces](http://we-link.chronusartcenter.org/) - LI WEIYI, 2020
+  * [The Ongoing Moment Presentation](https://jordanchan01.github.io/netart/Ziyi-Jordan-netart-project/index.html)
 ##### Folks below should be in touch with me if they partner up with someone and what artwork they will present on Monday.
 * Emilia -??
 * Ibtida - ???
