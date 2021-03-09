@@ -26,7 +26,7 @@
 * Jay + David - [Starry Night](https://anthology.rhizome.org/starrynight) - ALEX GALLOWAY, MARK TRIBE, AND MARTIN WATTENBERG, 1999
   * [Starry Night Presentation](https://jkjaykang.github.io/Week5/pages/homepage.html)
 * Alexis - [Nasty Nets](https://anthology.rhizome.org/nasty-nets) - JOHN MICHAEL BOLING, JOEL HOLMBERG, GUTHRIE LONERGAN, MARISA OLSON, ET AL
-  * [Nasty Nets Presentation](https://personalprof.alexiswilliams1.repl.co/webDev/netArt/index.html)
+  * [Nasty Nets Presentation](http://alexisdenisew.com/webDev/netArt/index.html)
 
 
 * Aaisha + Makoto -- [The Game](https://anthology.rhizome.org/the-game-the-game) - ANGELA WASHKO, 2016 - 2019
