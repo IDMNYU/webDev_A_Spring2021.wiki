@@ -11,9 +11,8 @@
 
 #### Class 12 - Wednesday March 10
 * CSS Animation studio + midterm discussion
-
-##### Student CSS Animation Resources:
-* Rebecca's example -  [MDN List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
+* Student CSS Animation Resources:
+  * Rebecca's example -  [MDN List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
 
 
 #### Assignment for Next week
