@@ -10,7 +10,7 @@
 * Watch: [Words](https://motionographer.com/quickie/words/) - Enle Li + Liz Xiong 
 
 #### Class 12 - Wednesday March 10
-* CSS Animations
+* CSS Animation studio + midterm discussion
 
 #### Assignment for Next week
 * We will not meet formally on Monday. Instead use it as time to work on your midterm.
