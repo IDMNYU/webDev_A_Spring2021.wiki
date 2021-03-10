@@ -18,3 +18,5 @@
 #### Assignment for Next week
 * We will not meet formally on Monday. Instead use it as time to work on your midterm.
 * Work on your midterm. Have a functional prototype for user testing in Wednesday's class. 
+ * Asynch students - post your prototype to Discord by 6pm EST on Tuesday. Make sure to look at all the other asynch student's prototypes and provide feedback in the form of comments and screenshots if applicable. 
+ * Synch students - should leave comments on at least two Asynch student's projects.   
