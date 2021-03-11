@@ -14,6 +14,7 @@
 * Student CSS Animation Resources:
   * Rebecca's example -  [MDN List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
   * Simple examples - [w3schools](https://www.w3schools.com/css/css3_transitions.asp)
+  * scroll animation - (https://css-tricks.com/books/greatest-css-tricks/scroll-animation/)
 
 
 #### Assignment for Next week
