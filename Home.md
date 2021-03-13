@@ -16,4 +16,4 @@ webDeb Section A - Class participants:
 * [Emilia!!](https://emiliaemcke.github.io)
 * [Maxine](https://ma4496.github.io)🐢 
 * [Entasa](https://Entasa.github.io) 
-* [Lucy](https://https://github.com/LucyLi119/LucyLi119.github.io) 
+* [Lucy](https://LucyLi119.github.io) 😁
