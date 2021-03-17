@@ -6,7 +6,7 @@
 
 #### Class 14 - Wednesday March 17
 * Midterm Project Uster Testing
-  * Midterm prototypes:
+  * Midterm prototypes: [Jay's prototype](https://jkjaykang.github.io/Week6/base_page.html)
 
 #### Midterm Projects Due by Friday March 19th at 11:59pm
 ##### Midterm Project Websites:
