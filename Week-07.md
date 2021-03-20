@@ -23,3 +23,4 @@
 * Ibtida Ifreet - [What is Love?](https://ibtidaifreet.github.io/MidtermProject/index.html)
 * Jinho Yang - [Photographs.](https://jinho72.github.io/midterm/main.html)
 * Maxine Anderson - [Quiz](https://ma4496.github.io/midterm/index.html)
+* Makoto Brown - [2HU HYPE SITE](https://mab1324.github.io/midterm/)
