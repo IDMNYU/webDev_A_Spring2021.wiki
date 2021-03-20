@@ -22,3 +22,4 @@
 * Alexis Williams - [Student Debt Cancellation](http://alexisdenisew.com/webDev/sfdc/index.html)
 * Ibtida Ifreet - [What is Love?](https://ibtidaifreet.github.io/MidtermProject/index.html)
 * Jinho Yang - [Photographs.](https://jinho72.github.io/midterm/main.html)
+* Maxine Anderson - [Quiz](https://ma4496.github.io/midterm/index.html)
