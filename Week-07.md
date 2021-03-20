@@ -21,3 +21,4 @@
 * Ziyi Wang - [Ukiyo-e: pictures of the floating world](https://ziyiwang716.github.io/mid-project/index.html)
 * Alexis Williams - [Student Debt Cancellation](http://alexisdenisew.com/webDev/sfdc/index.html)
 * Ibtida Ifreet - [What is Love?](https://ibtidaifreet.github.io/MidtermProject/index.html)
+* Jinho Yang - [Photographs.](https://jinho72.github.io/blob/master/midterm/main.html
