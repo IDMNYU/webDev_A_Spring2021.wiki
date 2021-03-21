@@ -25,3 +25,4 @@
 * Maxine Anderson - [Quiz](https://ma4496.github.io/midterm/index.html)
 * Makoto Brown - [History of Team Shanghai Alice](https://mab1324.github.io/midterm/)
 * Dylan Henry - [Video Games: Remakes and Sequels](https://dylan-henry618.github.io/Midterm-Project/)
+* Jay Kang - [HTML quest](https://jkjaykang.github.io/Week6/base_page.html)
