@@ -27,3 +27,4 @@
 * Dylan Henry - [Video Games: Remakes and Sequels](https://dylan-henry618.github.io/Midterm-Project/)
 * Jay Kang - [HTML quest](https://jkjaykang.github.io/Week6/base_page.html)
 * David Gray - [Hiroshi Yoshimura](https://gdavidgray.github.io/web_dev_page/midterm/index.html)
+* Aashna Soni - [Shades of India](https://aashnasoni.github.io/Midterm/homepage_index.html)
