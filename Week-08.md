@@ -4,7 +4,7 @@
   * running p5.js sketches in the browser
 
 #### Assignment for Wednesday:
-* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
+* Start reading - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 
 #### Class 16 - Wednesday March 24
 * Intro to The Medium is the Message - Marshall McLuhan
@@ -16,5 +16,6 @@
 
 
 #### Assignment for Monday
+* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 * There will be a reading response / programming homework related to the reading due Mon
-* [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
+* optional [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964 (original essay the assigned reading is based on if you are interested)
