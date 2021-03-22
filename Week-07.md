@@ -26,4 +26,4 @@
 * Makoto Brown - [History of Team Shanghai Alice](https://mab1324.github.io/midterm/)
 * Dylan Henry - [Video Games: Remakes and Sequels](https://dylan-henry618.github.io/Midterm-Project/)
 * Jay Kang - [HTML quest](https://jkjaykang.github.io/Week6/base_page.html)
-* David Gray - [https://gdavidgray.github.io/web_dev_page/midterm/index.html](Hiroshi Yoshimura)
+* David Gray - [Hiroshi Yoshimura](https://gdavidgray.github.io/web_dev_page/midterm/index.html)
