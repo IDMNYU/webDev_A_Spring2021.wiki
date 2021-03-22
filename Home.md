@@ -6,7 +6,7 @@ webDeb Section A - Class participants:
 * [Alexis](http://alexisdenisew.com/webDev) 😐
 * [Jinho](https://jinho72.github.io/landingPage/landingPage.html) 😎
 * [Dylan](https://dylan-henry618.github.io/Intro-To-Web-Dev/) ✋
-* [Aaisha](https://ayshafaris99.github.io/2021/) 🥰
+* [Aaisha](https://ayshafaris99.github.io) 🥰
 * [David](https://gdavidgray.github.io/web_dev_page/) 🐥
 * [Makoto](https://mab1324.github.io) ☕
 * [Jordan](https://jordanchan01.github.io/index.html) 🦖
