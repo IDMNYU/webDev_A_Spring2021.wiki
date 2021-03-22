@@ -14,7 +14,6 @@
 
 #### Midterm Projects Due by Friday March 19th at 11:59pm
 ##### Midterm Project Websites:
-* Post your name - [The title of your midterm project]()
 * Emilia Emcke - [Peter Pan](https://emiliaemcke.github.io/pages/page1.html)
 * Jordan Chan - [UX portfolio](https://jordanchan01.github.io/ux.portfolio/index.html#main)
 * Jules Kho - [Why I Am A Boomer](https://jewelsco18.github.io/Midterm/midterm_index.html) 
