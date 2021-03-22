@@ -28,3 +28,4 @@
 * Jay Kang - [HTML quest](https://jkjaykang.github.io/Week6/base_page.html)
 * David Gray - [Hiroshi Yoshimura](https://gdavidgray.github.io/web_dev_page/midterm/index.html)
 * Aashna Soni - [Shades of India](https://aashnasoni.github.io/midterm/homepage_index.html)
+* Entasa Chowdhury - [Colorism in South Asia](https://entasa.github.io/Mid2/)
