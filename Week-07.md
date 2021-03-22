@@ -28,3 +28,4 @@
 * David Gray - [Hiroshi Yoshimura](https://gdavidgray.github.io/web_dev_page/midterm/index.html)
 * Aashna Soni - [Shades of India](https://aashnasoni.github.io/midterm/homepage_index.html)
 * Entasa Chowdhury - [Colorism in South Asia](https://entasa.github.io/Mid2/)
+* Aaisha Al Jabri - [Middle Eastern Woman's dream](https://ayshafaris99.github.io/2021/midterm/index.html)
