@@ -1,12 +1,14 @@
 #### Class 15 - Monday March 22
 * Look at + Discuss midterm projects
-* Intro to JS
-  * running p5.js sketches in the browser
+
 
 #### Assignment for Wednesday:
 * Start reading - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 
 #### Class 16 - Wednesday March 24
+* Finish midterm project discussion
+* Intro to JS
+  * running p5.js sketches in the browser
 * Intro to The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
   * The DOM
