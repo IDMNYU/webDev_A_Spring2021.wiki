@@ -1,4 +1,5 @@
 #### Class 19 - Monday April 5
+* Jquery
 
 #### Assignment for Wednesday:
 * 
