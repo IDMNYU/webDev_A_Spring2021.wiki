@@ -1,4 +1,4 @@
-#### Class 17 - Monday March 29
+#### Class 17 - Monday March 29 - 
 * Intro to EcmaScript (JavaScript)
   * The DOM
   * Data Types
