@@ -1,4 +1,5 @@
 #### Class 17 - Monday March 29 - 
+* Discuss The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
   * The DOM
   * Data Types
