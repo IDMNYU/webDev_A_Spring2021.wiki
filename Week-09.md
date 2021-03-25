@@ -6,7 +6,7 @@
   * Getting DOM Elements + Event Listeners
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
 
-#### Assignment for Wednesday:
+#### Assignment for Wednesday (this due date might change - we'll see how Monday goes):
 * Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
 
 #### Class 16 - Wednesday March 31
