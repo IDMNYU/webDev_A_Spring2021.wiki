@@ -9,12 +9,10 @@
 * Finish midterm project discussion
 * Intro to JS
   * running p5.js sketches in the browser
-* Intro to The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
   * The DOM
-  * Data Types
   * Getting DOM Elements + Event Listeners
-* Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
+
 
 
 #### Assignment for Monday
