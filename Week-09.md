@@ -8,9 +8,17 @@
 * Review: [starting w/ native js lecture notes](https://github.com/IDMNYU/webDev_A_Spring2021/blob/main/week08/week08.pdf)
 * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) [pro tip: if you read only one of these - it should be this one ;)
-* Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+* Work on your button code and come to class on Wednesday prepared to continue working with your partner on your assignments
+
 
 #### Class 16 - Wednesday March 31
-
+* Work on pair programming THE BUTTON assignment
+* Pairs:
+  * Entasa + Ibtida
+  * Aaisha + Jules
+  * Jimena + Maxine
+  * David + Dylan
+  * Jay + Makoto
 
 #### Assignment for Monday
+Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
