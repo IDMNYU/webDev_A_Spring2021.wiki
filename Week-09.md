@@ -5,6 +5,7 @@
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
 
 #### Assignment for Wednesday (this due date might change - we'll see how Monday goes):
+* Review: [starting w/ native js lecture notes](https://github.com/IDMNYU/webDev_A_Spring2021/blob/main/week08/week08.pdf)
 * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
 * Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
