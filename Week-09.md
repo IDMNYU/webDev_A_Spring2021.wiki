@@ -13,6 +13,7 @@
 
 #### Class 16 - Wednesday March 31
 * Work on pair programming THE BUTTON assignment
+* present and discuss your code - add a link by your names below
 * Pairs:
   * Entasa + Ibtida
   * Aaisha + Jules
