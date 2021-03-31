@@ -19,7 +19,7 @@
   * Aaisha + Jules
   * Jimena + Maxine
   * David + Dylan
-  * Jay + Makoto
+  * [Jay + Makoto](https://jkjaykang.github.io/Week9/week9.html)
   * [Alexis](http://alexisdenisew.com/webDev/theButton/index.html)
 
 #### Assignment for Monday
