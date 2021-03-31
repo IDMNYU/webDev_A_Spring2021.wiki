@@ -17,7 +17,7 @@
 * Pairs:
   * [Entasa + Ibtida](https://entasa.github.io//Week9/Button.html)
   * Aaisha + Jules
-  * Jimena + Maxine
+  * [Jimena + Maxine](https://ma4496.github.io/button/)
   * David + [Dylan](https://dylan-henry618.github.io/Intro-To-Web-Dev/Button/Button.html) - [button](https://gdavidgray.github.io/web_dev_page/button/) [another button](https://dylan-henry618.github.io/Intro-To-Web-Dev/Button/Button.html)
   * [Jay + Makoto](https://jkjaykang.github.io/Week9/week9.html)
   * [Alexis](http://alexisdenisew.com/webDev/theButton/index.html)
