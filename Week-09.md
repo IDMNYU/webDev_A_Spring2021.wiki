@@ -20,7 +20,7 @@
   * Jimena + Maxine
   * David + Dylan
   * Jay + Makoto
-  * (Alexis)[http://alexisdenisew.com/webDev/theButton/index.html]
+  * [Alexis](http://alexisdenisew.com/webDev/theButton/index.html)
 
 #### Assignment for Monday
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below.
