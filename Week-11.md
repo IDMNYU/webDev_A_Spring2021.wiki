@@ -1,9 +1,11 @@
 #### Class 21 - Monday April 12
-
-#### Assignment for Wednesday:
 * JQuery Pair Programming Studio
 
+#### Assignment for Wednesday:
+Finish your project and post below before class on Wednesday
+
 #### Class 22 - Wednesday April 14
+* Look at and discuss jquery sites
 
 
 #### Assignment for Monday
