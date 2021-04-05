@@ -35,4 +35,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
  * [Jules](https://jewelsco18.github.io/Homework_5/hw5_index.html)
 * [Aaisha](https://ayshafaris99.github.io/2021/week10/index.html)
 * [Jinho](https://jinho72.github.io/week09-2/index.html)
-* [Entasa] (https://Entasa.github.io/Week9/Medium.html)
+* [Entasa](https://Entasa.github.io/Week9/Medium.html)
