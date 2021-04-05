@@ -31,3 +31,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 ##### The Medium is the Massage Response Sites:
  * [Alexis](https://themedium.alexiswilliams1.repl.co/)
  * Makoto - ["In the Future, Meaning Will Be Randomly Generated"](https://mab1324.github.io/hw5/)
+ * [Jay](https://jkjaykang.github.io/Week9/Medium/Medium.html)
