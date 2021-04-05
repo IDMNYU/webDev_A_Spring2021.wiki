@@ -29,4 +29,4 @@
 #### Assignment for Monday
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class. 
 ##### The Medium is the Massage Response Sites:
- *[Alexis}(https://themedium.alexiswilliams1.repl.co/)
+ *[Alexis](https://themedium.alexiswilliams1.repl.co/)
