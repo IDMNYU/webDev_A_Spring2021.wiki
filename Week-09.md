@@ -30,3 +30,4 @@
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class. 
 ##### The Medium is the Massage Response Sites:
  * [Alexis](https://themedium.alexiswilliams1.repl.co/)
+ * Makoto - ["In the Future, Meaning Will Be Randomly Generated"](https://mab1324.github.io/hw5/)
