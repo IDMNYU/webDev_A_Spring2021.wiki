@@ -50,3 +50,4 @@
 * Dylan - [Ways of Seeing] (https://drive.google.com/drive/folders/1ETsTubATXDKPGD3QXTysXW91MvPU43rq?usp=sharing)
 
 * Makoto - [Ways of Seeing Response](https://drive.google.com/drive/folders/1mnS8QNzejhy0zULpZdlqeiPh55Otnvhm?usp=sharing)
+* Ibtida - [Ways of Seeing Response](https://ibtidaifreet.github.io/AssignmentONE.html)
