@@ -8,7 +8,9 @@
 
 #### Class 20 - Wednesday April 7
 * Finish McLuhan web site discussion
-* Intro to JQuery + Assignment #8 Pair programming 
+* Intro to JQuery 
+* Pair programming studio time
 
 
 #### Assignment for Monday
+* With your partner - create a 
