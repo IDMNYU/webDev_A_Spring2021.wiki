@@ -8,7 +8,7 @@
 
 #### Class 20 - Wednesday April 7
 * Finish McLuhan web site discussion
-* Intro to JQuery 
+* Intro to JQuery + [assignment 8](https://github.com/IDMNYU/webDev_A_Spring2021/tree/main/week11)
 * Pair programming studio time
 
 
