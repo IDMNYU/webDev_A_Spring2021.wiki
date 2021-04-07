@@ -13,4 +13,4 @@
 
 
 #### Assignment for Monday
-* With your partner - create a 
+* Work on your pair programming project. Be prepared to show your one slide plan at the top of class on Monday. Come to class prepared to work with your partner. 
