@@ -7,7 +7,12 @@ Finish your project and post below before class on Wednesday
 #### Class 22 - Wednesday April 14
 Look at and discuss jquery sites
 
-###### JQ pair programming projects:
+###### JQ pair programming pairs:
+* Makoto
+* Jinho + Maxine
+* Dylan + Jay
+* Entasa + Ibtida
+* Aaisha + Aashna
 
 ##### Assignment for Monday
 No HW -  🌴 Spring Break 🌴🤮
