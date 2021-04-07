@@ -7,6 +7,7 @@
 * Review: [lecture notes](https://github.com/IDMNYU/webDev_A_Spring2021/tree/main/week10)
 
 #### Class 20 - Wednesday April 7
+* Finish McLuhan web site discussion
 * Intro to JQuery
 
 
