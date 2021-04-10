@@ -34,7 +34,7 @@
 * [Jinho](https://jinho72.github.io/)
 * [Aaisha](https://ayshafaris99.github.io/2021/week03/week03.html)
 * [Aashna](https://aashnasoni.github.io/week3.html)
-* [Ibtida](https://ibtidaifreet.github.io/AssignmentONE)
+* [Ibtida](https://ibtidaifreet.github.io/AssignmentTWO)
 
 
 
