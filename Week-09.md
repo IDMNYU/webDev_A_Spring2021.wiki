@@ -40,3 +40,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * [Aashna](https://aashnasoni.github.io/Week09/index.html)
 * [Jordan](https://jordanchan01.github.io/McLuhanResponse/index.html)
 * [Ibtida](https://ibtidaifreet.github.io/AssignmentSIX)
+* Emilia (https://emiliaemcke.github.io/pages/week08.html) 
