@@ -12,7 +12,7 @@ webDeb Section A - Class participants:
 * [Jordan](https://jordanchan01.github.io/index.html) 🦖
 * [Aashna](https://aashnasoni.github.io/mainindex.html) 🦋
 * [Jimena](https://jrz260.github.io/webdev2021/) ♥️
-* [Ibtida](https://ibtidaifreet.github.io/ibtida_ifreet.github.io/) 😩
+* [Ibtida](https://ibtidaifreet.github.io/index.html) 😩
 * [Emilia!!](https://emiliaemcke.github.io/pages)
 * [Maxine](https://ma4496.github.io)🐢 
 * [Entasa](https://Entasa.github.io) 
