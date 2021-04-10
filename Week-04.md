@@ -53,3 +53,4 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * Maxine's portrait of [Entasa](https://ma4496.github.io/week4/)
 * Emilia portrait of Emilia (https://emiliaemcke.github.io/week04.html)
 * Alexis' portrait of [Alexis](http://alexisdenisew.com/webDev/portait/index.html)
+* Ibtida's portrait of [Dylan](https://ibtidaifreet.github.io/AssignmentTHREE)
