@@ -12,7 +12,7 @@ Look at and discuss jquery sites
 * Jinho + Maxine
 * Dylan + Jay
 * Entasa + Ibtida
-* Aaisha + Aashna
+* Aaisha + Aashna + Jules
 
 ##### Assignment for Monday
 No HW -  🌴 Spring Break 🌴🤮
