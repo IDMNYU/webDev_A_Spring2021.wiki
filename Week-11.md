@@ -9,7 +9,7 @@ Look at and discuss jquery sites
 
 ###### JQ pair programming pairs:
 * Makoto
-* Jinho + Maxine
+* [Jinho + Maxine](https://jinho72.github.io/week10/index.html)
 * [Dylan + Jay](https://jkjaykang.github.io/Week11/drawboard.html)
 * Entasa + Ibtida
 * [Aaisha + Aashna + Jules](https://aashnasoni.github.io/Homework_6/tictactoe_index.html) 
