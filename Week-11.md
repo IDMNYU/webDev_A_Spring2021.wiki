@@ -8,7 +8,7 @@ Finish your project and post below before class on Wednesday
 Look at and discuss jquery sites
 
 ###### JQ pair programming pairs:
-* Makoto
+* [Makoto](https://mab1324.github.io/hw6/)
 * [Jinho + Maxine](https://jinho72.github.io/week10/index.html)
 * [Dylan + Jay](https://jkjaykang.github.io/Week11/drawboard.html)
 * [Entasa + Ibtida](https://Entasa.github.io/Wekk10/Fortune.html)
