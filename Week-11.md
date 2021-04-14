@@ -13,7 +13,7 @@ Look at and discuss jquery sites
 * Dylan + Jay
 * Entasa + Ibtida
 * Aaisha + Aashna + Jules
-* Alexis
+* [Alexis](http://alexisdenisew.com/webDev/pride/index.html) [Presentation](https://drive.google.com/file/d/15ePxmcKjx5imPdwPrdtHNJM5XnaBdbi5/view?usp=sharing)
 
 ##### Assignment for Monday
 No HW -  🌴 Spring Break 🌴🤮
