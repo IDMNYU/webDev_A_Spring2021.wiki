@@ -12,7 +12,7 @@ Look at and discuss jquery sites
 * Jinho + Maxine
 * [Dylan + Jay](https://jkjaykang.github.io/Week11/drawboard.html)
 * Entasa + Ibtida
-* Aaisha + Aashna + Jules (https://aashnasoni.github.io/Homework_6/tictactoe_index.html) 
+* [Aaisha + Aashna + Jules](https://aashnasoni.github.io/Homework_6/tictactoe_index.html) 
 * [Alexis](http://alexisdenisew.com/webDev/pride/index.html) [Presentation](https://drive.google.com/file/d/15ePxmcKjx5imPdwPrdtHNJM5XnaBdbi5/view?usp=sharing)
 
 ##### Assignment for Monday
