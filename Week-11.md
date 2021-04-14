@@ -11,7 +11,7 @@ Look at and discuss jquery sites
 * Makoto
 * [Jinho + Maxine](https://jinho72.github.io/week10/index.html)
 * [Dylan + Jay](https://jkjaykang.github.io/Week11/drawboard.html)
-* Entasa + Ibtida
+* Entasa + Ibtida(https://Entasa.github.io/Wekk10/Fortune.html)
 * [Aaisha + Aashna + Jules](https://aashnasoni.github.io/Homework_6/tictactoe_index.html) 
 * [Alexis](http://alexisdenisew.com/webDev/pride/index.html) [Presentation](https://drive.google.com/file/d/15ePxmcKjx5imPdwPrdtHNJM5XnaBdbi5/view?usp=sharing)
 * [David](https://gdavidgray.github.io/web_dev_page/JQuery/)
