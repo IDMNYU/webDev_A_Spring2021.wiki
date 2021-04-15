@@ -15,6 +15,7 @@ Look at and discuss jquery sites
 * [Aaisha + Aashna + Jules](https://aashnasoni.github.io/Homework_6/tictactoe_index.html) 
 * [Alexis](http://alexisdenisew.com/webDev/pride/index.html) [Presentation](https://drive.google.com/file/d/15ePxmcKjx5imPdwPrdtHNJM5XnaBdbi5/view?usp=sharing)
 * [David](https://gdavidgray.github.io/web_dev_page/JQuery/)
+* [Ziyi + Jordan] (https://jordanchan01.github.io/JQueryGame/index.html)
 
 ##### Assignment for Monday
 No HW -  🌴 Spring Break 🌴🤮
