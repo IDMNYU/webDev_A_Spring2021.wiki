@@ -17,6 +17,7 @@ Look at and discuss jquery sites
 * [David](https://gdavidgray.github.io/web_dev_page/JQuery/)
 * [Ziyi + Jordan](https://jordanchan01.github.io/JQueryGame/index.html)
 * [Jimena](https://jrz260.github.io/webdev2021/assignment8/index.html)
+* Emilia (https://emiliaemcke.github.io/pages/)
 
 ##### Assignment for Monday
 No HW -  🌴 Spring Break 🌴🤮
