@@ -1,4 +1,4 @@
 #### Post your project title and link with your name below
 
-*Ziyi - [Magazine Cover Generator](https://ziyiwang716.github.io/final/shelf.html)
-*Alexis - [Sex Ed](http://alexisdenisew.com/webDev/theSexbook/index.html) and [presentation](https://drive.google.com/file/d/1k3ltzvvFJEdLZtVpZCDLAU9UDbppufQP/view?usp=sharing)
+* Ziyi - [Magazine Cover Generator](https://ziyiwang716.github.io/final/shelf.html)
+* Alexis - [Sex Ed](http://alexisdenisew.com/webDev/theSexbook/index.html) and [presentation](https://drive.google.com/file/d/1k3ltzvvFJEdLZtVpZCDLAU9UDbppufQP/view?usp=sharing)
