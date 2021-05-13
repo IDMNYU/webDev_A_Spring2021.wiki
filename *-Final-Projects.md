@@ -5,4 +5,5 @@
 * Jules - [Sounds of Life](https://jewelsco18.github.io/Final/final_index.html)
 * Emilia - Get to know me: https://emiliaemcke.github.io/pages/index2.html
 * Jordan - [BTS Fanpage](https://jordanchan01.github.io/Final/FINAL/index.html)
+* David - [Fishing Simulator](https://gdavidgray.github.io/web_dev_page/Final/)
 
