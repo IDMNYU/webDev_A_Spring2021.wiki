@@ -7,4 +7,4 @@
 * Jordan - [BTS Fanpage](https://jordanchan01.github.io/Final/FINAL/index.html)
 * David - [Fishing Simulator](https://gdavidgray.github.io/web_dev_page/Final/)
 * Jay - [Lunch Buddy](https://jkjaykang.github.io/Final/project/FoodSelector_start.html)
-
+* Jimena - [New York City Bagels](https://jrz260.github.io/webdev2021/bagelsfinal/homepage.html)
