@@ -6,5 +6,5 @@
 * Emilia - Get to know me: https://emiliaemcke.github.io/pages/index2.html
 * Jordan - [BTS Fanpage](https://jordanchan01.github.io/Final/FINAL/index.html)
 * David - [Fishing Simulator](https://gdavidgray.github.io/web_dev_page/Final/)
-* Jay - [Lunch Buddy](https://jkjaykang.github.io/Final/project/FoodSelector.html)
+* Jay - [Lunch Buddy](https://jkjaykang.github.io/Final/project/FoodSelector_start.html)
 
