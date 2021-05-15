@@ -12,3 +12,4 @@
 * Jinho - [REMIX MACHINE](https://jinho72.github.io/final/final.html)
 * Maxine - [Volleyball Fundraiser](https://ma4496.github.io/final/index.html)
 * Makoto - [_Infinite Alice_ "Official Site" Alpha](https://mab1324.github.io/final)
+* Ibtida - [My Mixx of Emotions](https://ibtidaifreet.github.io/FinalProject/index.html)
