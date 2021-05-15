@@ -11,3 +11,4 @@
 * Aashna - [Virtual Travel Experience](https://aashnasoni.github.io/final/final.html)
 * Jinho - [REMIX MACHINE](https://jinho72.github.io/final/final.html)
 * Maxine - [Volleyball Fundraiser](https://ma4496.github.io/final/index.html)
+* Makoto - [_Infinite Alice_ "Official Site" Alpha](https://mab1324.github.io/final)
