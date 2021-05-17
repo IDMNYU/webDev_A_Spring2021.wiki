@@ -13,3 +13,4 @@
 * Maxine - [Volleyball Fundraiser](https://ma4496.github.io/final/index.html)
 * Makoto - [_Infinite Alice_ "Official Site" Alpha](https://mab1324.github.io/final)
 * Ibtida - [My Mixx of Emotions](https://ibtidaifreet.github.io/FinalProject/index.html)
+* Entasa - [PCOS Diary](https://entasa.github.io/Final/homepage.html)
